@@ -33,6 +33,7 @@ const PROVIDER_KINDS: ProviderKind[] = [
   'nodehost',
   'ishosting',
   'aws',
+  'googlecloud',
   'manual',
 ];
 
